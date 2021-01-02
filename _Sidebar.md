@@ -1,3 +1,4 @@
 - [Home](home)
 - [Platform setup](Platform-setup)
 - [Initialize](Initialize)
+- [Create an ad](Creating-an-ad)
