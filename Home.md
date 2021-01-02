@@ -6,4 +6,4 @@ This is a library to help you to create native ads entirely in dart (flutter)
 - iOS is NOT supported yet!
 
 ***
-[Get started](../Platform-setup)
+[Get started](Platform-setup)
