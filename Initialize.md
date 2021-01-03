@@ -40,3 +40,7 @@ Learn how to create your own native ads unit ids [here](https://support.google.c
 
 ## When to request ads
 Applications displaying native ads are free to request them in advance of when they'll actually be displayed. In many cases, this is the recommended practice. An app displaying a list of items with native ads mixed in, for example, can load native ads for the whole list, knowing that some will be shown only after the user scrolls the view and some may not be displayed at all.
+
+***
+| [Next: Creating an ad](Creating-an-ad) |
+| -------------------------------------- |
