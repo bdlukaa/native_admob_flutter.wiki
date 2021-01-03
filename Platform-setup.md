@@ -33,5 +33,5 @@ iOS is currently not supported (I don't have an Apple environment :/).
 Feel free to [create a pull request](https://github.com/bdlukaa/native_admob_flutter/pulls) with the implementation for it :)
 
 ***
-| [Next: Initialize](../Initialize) |
+| [Next: Initialize](Initialize) |
 | ------------------------------ |
