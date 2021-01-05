@@ -11,7 +11,7 @@ NativeAd(
 ```
 
 This library provides a default layout builder: `adBannerLayoutBuilder`:
-![A native ad screenshot](screenshots/default_banner_screenshot.png)
+![A native ad screenshot](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/default_banner_screenshot.png)
 
 ## Creating a layout builder
 
@@ -118,8 +118,8 @@ NativeAd(
 [Learn more](https://support.google.com/admob/answer/6240809)
 
 More screenshots
-![](screenshots/full_native_ad_screenshot.png)
-![](screenshots/banner_native_ad_screenshot.png)
+![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/full_native_ad_screenshot.png)
+![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/banner_native_ad_screenshot.png)
 
 The code for these can be found in [example](example/)
 
