@@ -8,7 +8,7 @@ import 'package:flutter/foundation.dart';
 String get admobUnitId {
   /// Always test with test ads
   if (kDebugMode)
-    return 'ca-app-pub-3940256099942544/2247696110';
+    return NativeAds.testAdUnitId;
   else return 'your-native-ad-unit-id';
 }
 
@@ -16,7 +16,7 @@ void main() {
   // Add this line if you will initialize it before runApp
   WidgetsFlutterBinding.ensureInitialized();
   // default native ad unit id: ca-app-pub-3940256099942544/2247696110
-  NativeAds.initialize(admobUnitId);
+  NativeAds.initialize(nativeAdUnitId: admobUnitId);
   runApp(MyApp());
 }
 ```
@@ -32,7 +32,7 @@ The easiest way to load test ads is to use the dedicated test ad unit ID for Nat
 App ID: `ca-app-pub-3940256099942544~3347511713`\
 Unit ID: `ca-app-pub-3940256099942544/2247696110`
 
-It's been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
+They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
 
 For more information about how the Mobile Ads SDK's test ads work, see [Test Ads](https://developers.google.com/admob/android/test-ads).
 
