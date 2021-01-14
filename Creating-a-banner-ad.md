@@ -1,3 +1,6 @@
+# Banner Ads
+Banner ads occupy a spot within an app's layout, either at the top or bottom of the device screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.
+
 # Creating an ad
 To create an ad, use the widget `BannerAd`:
 ```dart
@@ -6,7 +9,7 @@ BannerAd(size: BannerSize.BANNER)
 
 The default size is `SMART_BANNER`
 
-## Smart Banners
+## [Smart Banners](https://developers.google.com/admob/android/banner/smart)
 Smart Banners are ad units that render screen-width banner ads on any screen size across different devices in either orientation. Smart Banners detect the width of the device in its current orientation and create the ad view that size.\
 Three ad heights are implemented in smart banners:
 | Ad height | Screen height |
@@ -14,6 +17,11 @@ Three ad heights are implemented in smart banners:
 | 32 dp     | ≤ 400 dp      |
 | 50 dp     | > 400 dp and ≤ 720 dp |
 | 90 dp     | > 720 dp      |
+
+Typically, Smart Banners on phones have a height of 50 dp in portrait and 32 dp in landscape. On tablets, height is normally 90 dp in both orientations.
+
+When an image ad isn't large enough to take up the entire allotted space, the image will be centered, and the space on either side will be filled in.
+![](https://developers.google.com/admob/images/smartfill.png)
 
 ### Usage
 ```dart
