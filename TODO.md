@@ -1,5 +1,3 @@
-# TODO:
-
 - [iOS support](https://developers.google.com/admob/ios/native/start)
 - [Support mediation](https://developers.google.com/admob/android/mediate)
 
