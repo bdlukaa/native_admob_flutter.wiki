@@ -1,9 +1,20 @@
-## Using controller and listening to events
+## Initialize 
 
 ```dart
-// Init the controller
 final controller = NativeAdController();
 
+// Dispose the controller. 
+// You can't use the it again once it's disposed
+@override
+void dispose() {
+  controller.dispose();
+  super.dispose();
+}
+```
+
+## Listen to events
+
+```dart
 @override
 void initState() {
   super.initState();
@@ -37,19 +48,36 @@ void initState() {
       }
   });
 }
+```
 
-// Use the controller in the NativeAd
-@override
-Widget build(BuildContext context) {
-  return NativeAd(controller: controller);
-}
+## Listen to video events
 
-// Dispose the controller. 
-// You can't use the it again once it's disposed
+```dart
 @override
-void dispose() {
-  controller.dispose();
-  super.dispose();
+void initState() {
+  super.initState();
+  controller.onVideoEvent.listen((e) {
+    final event = e.keys.first;
+    switch (event) {
+      case AdVideoEvent.start:
+        print('video started');
+        break;
+      case NativeAdEvent.play:
+        print('video played');
+        break;
+      case AdVideoEvent.pause:
+        print('video paused');
+        break;
+      case AdVideoEvent.end:
+        print('video finished');
+        break;
+      case AdVideoEvent.mute;
+        print('video muted');
+        break;
+      default:
+        break;
+    }
+  });
 }
 ```
 
