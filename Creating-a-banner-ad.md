@@ -20,7 +20,7 @@ Three ad heights are implemented in smart banners:
 
 Typically, Smart Banners on phones have a height of 50 dp in portrait and 32 dp in landscape. On tablets, height is normally 90 dp in both orientations.
 
-When an image ad isn't large enough to take up the entire allotted space, the image will be centered, and the space on either side will be filled in.
+When an image ad isn't large enough to take up the entire allotted space, the image will be centered, and the space on either side will be filled in.\
 ![](https://developers.google.com/admob/images/smartfill.png)
 
 ### Usage
@@ -61,3 +61,7 @@ BannerAd(
   ...
 )
 ```
+
+***
+| [Next: Using the controller and listening to events](Using-the-controller-and-listening-to-events) |
+| -------------------------------------------------------------------------------------------------- |
