@@ -2,8 +2,9 @@
 - [Platform setup](Platform-setup)
 - [Initialize](Initialize)
 # Native
-- [Create an ad](Creating-an-ad)
+- [Create a native ad](Creating-a-native-ad)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-events)
 - [Ad Options](Native-Ad-Options)
 - [Custom mute this ad](Custom-mute-this-ad)
 # Banner
+= [Create a banner ad](Creating-a-banner-ad)
