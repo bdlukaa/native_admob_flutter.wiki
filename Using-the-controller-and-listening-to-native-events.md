@@ -10,23 +10,23 @@ void initState() {
   controller.onEvent.listen((e) {
       final event = e.keys.first;
       switch (event) {
-        case AdEvent.loading:
+        case NativeAdEvent.loading:
           print('loading');
           break;
-        case AdEvent.loaded:
+        case NativeAdEvent.loaded:
           print('loaded');
           break;
-        case AdEvent.loadFailed:
+        case NativeAdEvent.loadFailed:
           final errorCode = e.values.first;
           print('loadFailed $errorCode');
           break;
-        case AdEvent.impression:
+        case NativeAdEvent.impression:
           print('ad rendered');
           break;
-        case AdEvent.clicked;
+        case NativeAdEvent.clicked;
           print('clicked');
           break;
-        case AdEvent.muted:
+        case NativeAdEvent.muted:
           showDialog(
             ...,
             builder: (_) => AlertDialog(title: Text('Ad muted')),
