@@ -1,7 +1,7 @@
 - [x] Android
 - [ ] iOS
 
-Google only supports native ads on mobile. Web and desktop are out of reach
+AdMOB only supports ads on mobile. Web and desktop are out of reach
 
 ## Android
 
