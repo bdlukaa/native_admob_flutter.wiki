@@ -3,6 +3,7 @@
 - [Initialize](Initialize)
 # Native
 - [Create a native ad](Creating-a-native-ad)
+- [Using AdBuilder and Placeholders](Native-Ad-builder-and-placeholders)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-native-events)
 - [Ad Options](Native-Ad-Options)
 - [Custom mute this ad](Custom-mute-this-ad)
