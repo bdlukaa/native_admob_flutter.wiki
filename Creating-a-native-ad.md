@@ -127,5 +127,5 @@ More screenshots
 The code for these can be found in [example](example/)
 
 ***
-| [Next: Using the controller and listening to events](Using-the-controller-and-listening-to-events) |
-| -------------------------------------------------------------------------------------------------- |
+| [Next: Using Ad Builder and Placeholders](Native-Ad-builder-and-placeholders) |
+| ----------------------------------------------------------------------------- |
