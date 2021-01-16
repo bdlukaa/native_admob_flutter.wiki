@@ -1,4 +1,4 @@
-# Banner Ads
+## Banner Ads
 Banner ads occupy a spot within an app's layout, either at the top or bottom of the device screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.
 
 # Creating an ad
