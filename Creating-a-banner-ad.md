@@ -70,7 +70,7 @@ BannerAd(
 ```
 
 ### Deprecated
-As of [SDK v20](https://developers.google.com/admob/android/migration#smart), Smart Banner ads are deprecated in favor of [adaptive banner](https://developers.google.com/admob/android/banner/adaptive) ads. Adaptive banners provide superior performance and more flexibility in setting ad width.
+As of [SDK v20](https://developers.google.com/admob/android/migration#smart), Smart Banner ads are deprecated in favor of [adaptive banner](adaptive-banners) ads. Adaptive banners provide superior performance and more flexibility in setting ad width.
 
 ## Other sizes
 | Name             | `Width`x`Height` | Availability       |
