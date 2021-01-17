@@ -10,6 +10,8 @@
 # Banner
 - [Create a banner ad](Creating-a-banner-ad)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-banner-events)
+# Interstitial
+- [Create an interstitial ad](Creating-a-interstitial-ad)
 
 ---
 - [TODO](TODO)
