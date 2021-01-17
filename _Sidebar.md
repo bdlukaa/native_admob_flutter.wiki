@@ -9,6 +9,7 @@
 - [Custom mute this ad](Custom-mute-this-ad)
 # Banner
 - [Create a banner ad](Creating-a-banner-ad)
+- [Using AdBuilder and Placeholders](Banner-Ad-builder-and-placeholders)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-banner-events)
 # Interstitial
 - [Create an interstitial ad](Creating-an-interstitial-ad)
