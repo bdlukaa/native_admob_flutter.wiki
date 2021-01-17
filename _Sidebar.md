@@ -11,7 +11,7 @@
 - [Create a banner ad](Creating-a-banner-ad)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-banner-events)
 # Interstitial
-- [Create an interstitial ad](Creating-a-interstitial-ad)
+- [Create an interstitial ad](Creating-an-interstitial-ad)
 
 ---
 - [TODO](TODO)
