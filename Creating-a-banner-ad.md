@@ -18,15 +18,16 @@ To pick the best ad size, adaptive banners use fixed aspect ratios instead of fi
 
 Adaptive banners are designed to be a drop-in replacement for the industry standard 320x50 banner size, as well as the smart banner format they supersede.
 
-These banner sizes are commonly used as anchored banners, which are usually locked to the top or bottom of the screen. For such anchored banners, the aspect ratio when using adaptive banners will be similar to that of a standard 320x50 ad, as can be seen in these screenshots:\
-<img title="320x50 Banner" src="https://developers.google.com/admob/images/Android_banner.png" alt="drawing" width="200"/>
-<img title="Smart Banner" src="https://developers.google.com/admob/images/Android_smart.png" alt="drawing" width="200"/>
-<img title="Adaptive Banner" src="https://developers.google.com/admob/images/Android_adaptive.png" alt="drawing" width="200"/>
+These banner sizes are commonly used as anchored banners, which are usually locked to the top or bottom of the screen. For such anchored banners, the aspect ratio when using adaptive banners will be similar to that of a standard 320x50 ad.
 
 An adaptive banner makes better use of the available screen size. Additionally, compared to a smart banner, an adaptive banner is a better choice because:
-
   - It uses a provided width rather than full screen width, enabling you to account for display cutouts .
   - It selects an optimal height for the specific device, rather than having a constant height across different sized devices, mitigating the effects of device fragmentation.
+
+Both `320x50 Banner` and `Adaptive Banner` in a device with a width of `360`:
+| 320x50 Banner | Adaptive Banner |
+| ------------- | --------------- |
+| <img title="320x50 Banner" src="https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/banner/standart_banner.png" alt="drawing" width="350"/> | <img title="Adaptive Banner" src="https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/banner/adaptive_banner.png" alt="drawing" width="350"/> |
 
 ### Implementation Notes
 
