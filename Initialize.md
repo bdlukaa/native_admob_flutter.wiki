@@ -5,18 +5,25 @@ Before creating any ads, you must initalize the admob. It can be initialized onl
 ```dart
 import 'package:flutter/foundation.dart';
 
-String get nativeUnitId {
+String get nativeAdUnitId {
   /// Always test with test ads
   if (kDebugMode)
     return MobileAds.nativeAdTestUnitId;
   else return 'your-native-ad-unit-id';
 }
 
-String get bannerUnitId {
+String get bannerAdUnitId {
   /// Always test with test ads
   if (kDebugmode)
     return MobileAds.bannerAdTestUnitId;
   else return 'you-banner-ad-unit-id';
+}
+
+String get interstitialAdUnitId {
+  /// Always test with test ads
+  if (kDebugmode)
+    return MobileAds.interstitialAdTestUnitId;
+  else return 'you-interstitial-ad-unit-id';
 }
 
 void main() {
@@ -25,6 +32,7 @@ void main() {
   MobileAds.initialize(
     nativeAdUnitId: nativeAdUnitId,
     bannerAdUnitId: bannerAdUnitId,
+    interstitialAdUnitId: interstitialAdUnitId,
   );
   runApp(MyApp());
 }
@@ -44,6 +52,9 @@ Test Ids:
  - Banner Unit ID: `ca-app-pub-3940256099942544/6300978111`
    | [Next: Creating a banner ad](Creating-a-banner-ad) |
    | -------------------------------------------------- |
+- Interstitial Unit ID: `ca-app-pub-3940256099942544/1033173712`
+   | [Next: Creating an interstitial ad](Creating-an-interstitial-ad) |
+   | ---------------------------------------------------------------- |
 
 They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
 
