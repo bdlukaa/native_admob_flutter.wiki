@@ -9,6 +9,42 @@ BannerAd(size: BannerSize.BANNER)
 
 The default size is `SMART_BANNER`
 
+## [Adaptive Banners](https://developers.google.com/admob/android/banner/adaptive)
+Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device. Improving on smart banners, which only supported fixed heights, adaptive banners let developers specify the ad-width and use this to determine the optimal ad size.
+
+To pick the best ad size, adaptive banners use fixed aspect ratios instead of fixed heights. This results in banner ads that occupy a more consistent portion of the screen across devices and provide opportunities for improved performance.
+
+### When to use adaptive banners
+
+Adaptive banners are designed to be a drop-in replacement for the industry standard 320x50 banner size, as well as the smart banner format they supersede.
+
+These banner sizes are commonly used as anchored banners, which are usually locked to the top or bottom of the screen. For such anchored banners, the aspect ratio when using adaptive banners will be similar to that of a standard 320x50 ad, as can be seen in these screenshots:\
+<img title="320x50 Banner" src="https://developers.google.com/admob/images/Android_banner.png" alt="drawing" width="200"/>
+<img title="Smart Banner" src="https://developers.google.com/admob/images/Android_smart.png" alt="drawing" width="200"/>
+<img title="Adaptive Banner" src="https://developers.google.com/admob/images/Android_adaptive.png" alt="drawing" width="200"/>
+
+An adaptive banner makes better use of the available screen size. Additionally, compared to a smart banner, an adaptive banner is a better choice because:
+
+  - It uses a provided width rather than full screen width, enabling you to account for display cutouts .
+  - It selects an optimal height for the specific device, rather than having a constant height across different sized devices, mitigating the effects of device fragmentation.
+
+### Implementation Notes
+
+- Adaptive Banners will NOT work if the parent width is infinity. That means it can't be wrraped in a `Row` without an `Expanded` or in a horizontal `ListView`, for example.
+- Ensure that your ad view background is opaque (It can't be transparent) to be compliant with AdMob policies when smaller ad sizes serve that do not fill the ad slot.
+- The adaptive banner sizes are designed to work best when using the full available width. In most cases, this will be the full width of the screen of the device in use. Be sure to take into account applicable display cutouts.
+- Adaptive banner height is never larger than 15% of the device's height (`MediaQuery.of(context).height * 0.15`) and never smaller than `50`.
+
+### Usage
+
+```dart
+BannerAd(
+  ...
+  size: BannerSize.ADAPTIVE,
+  ...
+)
+```
+
 ## [Smart Banners](https://developers.google.com/admob/android/banner/smart)
 Smart Banners are ad units that render screen-width banner ads on any screen size across different devices in either orientation. Smart Banners detect the width of the device in its current orientation and create the ad view that size.\
 Three ad heights are implemented in smart banners:
@@ -34,8 +70,6 @@ BannerAd(
 
 ### Deprecated
 As of [SDK v20](https://developers.google.com/admob/android/migration#smart), Smart Banner ads are deprecated in favor of [adaptive banner](https://developers.google.com/admob/android/banner/adaptive) ads. Adaptive banners provide superior performance and more flexibility in setting ad width.
-
-#### Note: Adaptive Banners are not supported by this plugin yet
 
 ## Other sizes
 | Name             | `Width`x`Height` | Availability       |
