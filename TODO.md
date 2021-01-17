@@ -7,7 +7,3 @@
 - Add interaction with the ad
   - Tooltips
   - Buttton press effect
-
-## Banner
-
-- [Support adaptive banner ads](https://developers.google.com/admob/android/banner/adaptive)
