@@ -7,7 +7,7 @@ To create an ad, use the widget `BannerAd`:
 BannerAd(size: BannerSize.BANNER)
 ```
 
-The default size is `SMART_BANNER`
+The default size is `ADAPTIVE_BANNER`
 
 ## [Adaptive Banners](https://developers.google.com/admob/android/banner/adaptive)
 Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device. Improving on smart banners, which only supported fixed heights, adaptive banners let developers specify the ad-width and use this to determine the optimal ad size.
