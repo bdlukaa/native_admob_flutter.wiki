@@ -55,6 +55,9 @@ Test Ids:
 - Interstitial Unit ID: `ca-app-pub-3940256099942544/1033173712`
    | [Next: Creating an interstitial ad](Creating-an-interstitial-ad) |
    | ---------------------------------------------------------------- |
+- Rewarded Unit ID: `ca-app-pub-3940256099942544/5224354917`
+   | [Next: Creating a rewarded ad](Creating-a-rewarded-ad) |
+   | ------------------------------------------------------ |
 
 They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
 
