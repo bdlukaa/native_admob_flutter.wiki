@@ -24,6 +24,15 @@ void dispose() {
 ## (Re)loading the ad
 To `load` or `reload` the ad, use `controller.load()`
 
+You can optionally use [`NativeAdOptions`](Native-Ad-Options) and set another `unitId` that isn't the default one:
+
+```dart
+controller.load(
+  options: NativeAdOptions(...),
+  unitId: yourUnitId,
+);
+```
+
 ## Listen to events
 
 ```dart
