@@ -1,9 +1,18 @@
+To have better control over the ad, you can use a `NativeAdController`:
+
 ## Initialize 
 
 ```dart
+// Init the controller
 final controller = NativeAdController();
 
-// Dispose the controller. 
+// Use the controller
+@override
+Widget build(BuildContext context {
+  return NativeAd(controller: controller);
+}
+
+// Dispose the controller to free up resources. 
 // You can't use the it again once it's disposed
 @override
 void dispose() {
@@ -11,6 +20,9 @@ void dispose() {
   super.dispose();
 }
 ```
+
+## (Re)loading the ad
+To `load` or `reload` the ad, use `controller.load()`
 
 ## Listen to events
 
