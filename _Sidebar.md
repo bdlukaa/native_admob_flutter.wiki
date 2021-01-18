@@ -18,4 +18,5 @@
 
 ---
 - [TODO](TODO)
+- [EU Consent 🔗](https://pub.dev/packages/admob_consent)
 - [Complying with Google's Precise Location Data Policy](Complying-with-the-Precise-Location-Data-Policy)
