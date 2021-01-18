@@ -65,7 +65,7 @@ interstitialAd.onEvent.listen((e) {
 });
 ```
 
-## Using an AdListener to reload
+### Using an AdListener to reload
 `InterstitialAdEvent.closed` is a handy place to `load` a new interstitial after displaying the previous one:
 ```dart
 interstitialAd.onEvent.listen((e) {
