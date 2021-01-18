@@ -8,6 +8,8 @@ I've been maintaining this package for quite a long time and blowing up slowly. 
   <a href="https://www.buymeacoffee.com/bdlukaa"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=bdlukaa&button_colour=FF5F5F&font_colour=ffffff&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00"></a>
 </p
 
+***
+
 ## Screenshots
 ### Native Ads Screenshots
 
