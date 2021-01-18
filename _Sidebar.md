@@ -1,20 +1,21 @@
 - [Home](home)
 - [Platform setup](Platform-setup)
 - [Initialize](Initialize)
-# Native
+### Native
 - [Create a native ad](Creating-a-native-ad)
 - [Using AdBuilder and Placeholders](Native-Ad-builder-and-placeholders)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-native-events)
 - [Ad Options](Native-Ad-Options)
 - [Custom mute this ad](Custom-mute-this-ad)
-# Banner
+### Banner
 - [Create a banner ad](Creating-a-banner-ad)
 - [Using AdBuilder and Placeholders](Banner-Ad-builder-and-placeholders)
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-banner-events)
-# Interstitial
+### Interstitial
 - [Create an interstitial ad](Creating-an-interstitial-ad)
-# Rewarded
+### Rewarded
 - [Create a rewarded ad](Creating-a-rewarded-ad)
 
 ---
 - [TODO](TODO)
+- [Complying with Google's Precise Location Data Policy](Complying-with-the-Precise-Location-Data-Policy)
