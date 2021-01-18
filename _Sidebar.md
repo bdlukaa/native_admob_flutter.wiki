@@ -13,6 +13,8 @@
 - [Using the controller and listening to events](Using-the-controller-and-listening-to-banner-events)
 # Interstitial
 - [Create an interstitial ad](Creating-an-interstitial-ad)
+# Rewarded
+- [Create a rewarded ad](Creating-a-rewarded-ad)
 
 ---
 - [TODO](TODO)
