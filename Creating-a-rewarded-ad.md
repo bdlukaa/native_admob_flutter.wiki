@@ -14,6 +14,8 @@ In order to show an ad, it needs to be loaded first. You can use `load()` to loa
 rewardedAd.load();
 ```
 
+To verify if the ad is loaded, use `rewardedAd.isLoaded`
+
 ## Show the ad
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.
 
