@@ -31,6 +31,16 @@ This sets the aspect ratio for image or video to be returned for the native ad. 
 
 If it is not set, ads with any aspect ratio will be returned.
 
+## Using with the controller
+You can use `NativeAdOptions` in the `load()` method:
+```dart
+controller.load(
+  options: NativeAdOptions(
+    ...
+  ),
+);
+```
+
 ***
 | [Next: Custom mute this ad](Custom-mute-this-ad) |
 | ------------------------------------------------ |
