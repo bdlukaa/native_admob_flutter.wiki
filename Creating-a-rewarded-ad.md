@@ -80,8 +80,9 @@ rewardedAd.onEvent.listen((e) {
        break;
   }
 });
-
 ```
+
+#### Do NOT show a new ad in `RewardedAdEvent.closed`, because it'll become infinite.
 
 ## Using rewarded ads more than once
 A `RewardedAd` object can be used only once until it become useless, that means you need to create a new `RewardedAd` everytime you need to use it again:
@@ -103,3 +104,5 @@ void onPressed() async {
   extraCoinsRewardedAd = (await RewardedAd.createAndLoad())..show();
 }
 ```
+
+You can find a full example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/full_screen_ads.dart)
