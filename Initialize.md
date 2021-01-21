@@ -1,6 +1,5 @@
-# Initialize
-
-Before creating any ads, you must initalize the admob. It can be initialized only once:
+## [Initialize the Mobile Ads SDK](https://developers.google.com/admob/android/quick-start#initialize_the_mobile_ads_sdk)
+Before loading ads, have your app initialize the Mobile Ads SDK by calling `MobileAds.initialize()` which initializes the SDK and return a `Future` that completes once initialization is done (or after a 30-second timeout). This can be done only once, ideally at app launch. If you try to initialize it more than once, an `AssertionError` is thrown
 
 ```dart
 import 'package:flutter/foundation.dart';
@@ -26,6 +25,13 @@ String get interstitialAdUnitId {
   else return 'you-interstitial-ad-unit-id';
 }
 
+String get rewardedAdUnitId {
+  /// Always test with test ads
+  if (kDebugmode)
+    return MobileAds.rewardedAdTestUnitId;
+  else return 'you-interstitial-ad-unit-id';
+}
+
 void main() {
   // Add this line if you will initialize it before runApp
   WidgetsFlutterBinding.ensureInitialized();
@@ -33,12 +39,12 @@ void main() {
     nativeAdUnitId: nativeAdUnitId,
     bannerAdUnitId: bannerAdUnitId,
     interstitialAdUnitId: interstitialAdUnitId,
+    rewardedAdUnitId: rewardedAdUnitId,
   );
   runApp(MyApp());
 }
 ```
-
-❗NOTE:❗ Unit IDs `are NOT` App IDs
+You can find a complete example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/main.dart)
 
 ## Always test with test ads
 
@@ -59,6 +65,49 @@ Test Ids:
    | [Next: Creating a rewarded ad](Creating-a-rewarded-ad) |
    | ------------------------------------------------------ |
 
+See all the test unit ids [here](https://developers.google.com/admob/android/test-ads#sample_ad_units)
+
 They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
 
 For more information about how the Mobile Ads SDK's test ads work, see [Test Ads](https://developers.google.com/admob/android/test-ads).
+
+### [Enable test devices](https://developers.google.com/admob/android/test-ads#enable_test_devices)
+If you want to do more rigorous testing with production-looking ads, you can now configure your device as a test device and use your own ad unit IDs that you've created in the AdMob UI. Test devices can either be added in the AdMob UI or programmatically using the Google Mobile Ads SDK.
+
+#### [Add your test device in the AdMob UI](https://developers.google.com/admob/android/test-ads#sample_ad_units)
+For a simple, non-programmatic way to add a test device and test new or existing app builds, use the AdMob UI. [Learn how](https://support.google.com/admob/answer/9691433).
+
+**Key Point**: New test devices typically start serving test ads in your app within 15 minutes, but it can also take up to 24 hours.
+
+#### [Add your test device programmatically](https://developers.google.com/admob/android/test-ads#add_your_test_device_programmatically)
+If you want to test ads in your app as you're developing, follow the steps below to programmatically register your test device.
+1. Load your ads-integrated app and make an ad request.
+2. Check the logcat output for a message that looks like the one below, which shows you your device ID and how to add it as a test device:
+   ```
+   I/Ads: Use RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231")) to get test ads on this device."
+   ```
+   Copy your test device ID to your clipboard. (In the example above, the device ID is `33BE2250B43518CCDA7DE426D04EE231`)
+3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])`
+   **⭐**: Be sure to remove the code that sets these test device IDs before you release your app.
+4. Hot restart your app. If the ad is a Google ad, you'll see a Test Ad label centered at the top of the ad (banner, interstitial, or rewarded video). For native advanced ads, the headline asset is prepended with the string 'Test mode':
+   | Android test ad | Native test ad |
+   | --------------- | -------------- |
+   | ![]()![](https://developers.google.com/admob/images/android-testad-0.png) | ![](https://developers.google.com/admob/images/native-testad.png) |
+
+## Enabling hybrid composition for android
+
+Once initialized, you can enable hybrid composition as following:
+
+```dart
+MobileAds.useHybridComposition = true;
+```
+
+Or you can enable it on initialization:
+
+```dart
+MobileAds.initialize(useHybridComposition: true);
+```
+
+It's enabled by default on Android 19 and on iOS. Note that on Android versions prior to Android 10 Hybrid Composition has some [performance drawbacks](https://flutter.dev/docs/development/platform-integration/platform-views?tab=android-platform-views-kotlin-tab#performance).
+
+#### **Note**: It autommatically does the checking for you about the android version, so you don't need to worry about it.
