@@ -5,7 +5,8 @@ AdMOB only supports ads on mobile. Web and desktop are out of reach
 
 ## Android
 
-Add your ADMOB App ID ([How to find it?](https://support.google.com/admob/answer/7356431)) in `AndroidManifest.xml`.
+### [Update your AndroidManifest.xml](https://developers.google.com/admob/android/quick-start#update_your_androidmanifestxml)
+Add your ADMOB App ID ([How to find it?](https://support.google.com/admob/answer/7356431)) in `AndroidManifest.xml`. [Learn more](https://developers.google.com/admob/android/quick-start#update_your_androidmanifestxml)
 
 ```xml
 <manifest>
@@ -17,8 +18,13 @@ Add your ADMOB App ID ([How to find it?](https://support.google.com/admob/answer
   </application>
 </manifest>
 ```
+**Key Point**: In a real app, it is important that you use your `actual AdMob app ID`, not the one listed above. If you're just looking to experiment with the SDK in a Hello World app, though, you can use the sample app ID shown above.
 
-Change `minSdkVersion` to `19`. It's the minimum sdk version required by flutter to use a PlatformView. [Learn more](https://flutter.dev/docs/development/platform-integration/platform-views#on-the-platform-side)
+**Important**: This step is required. Failure to add this `<meta-data>` tag results in a crash with the message: `The Google Mobile Ads SDK was initialized incorrectly`.
+
+### Change minSdkVersion
+
+If you'll use `NativeAds`, change `minSdkVersion` to `19` or higher. It's the minimum sdk version required by flutter to use a PlatformView. [Learn more](https://flutter.dev/docs/development/platform-integration/platform-views#on-the-platform-side)
 
 ```groovy
 android {
@@ -28,23 +34,15 @@ android {
 }
 ```
 
-### Enabling hybrid composition
+If you won't, change it to `16` or higher.
 
-Once initialized, you can enable hybrid composition as following:
-
-```dart
-NativeAds.useHybridComposition = true;
+```groovy
+android {
+    defaultConfig {
+        minSdkVersion 16
+    }
+}
 ```
-
-Or you can enable it on initialization:
-
-```dart
-NativeAds.initialize(useHybridComposition: true);
-```
-
-It's enabled by default on Android 19. Note that on Android versions prior to Android 10 Hybrid Composition has some [performance drawbacks](https://flutter.dev/docs/development/platform-integration/platform-views?tab=android-platform-views-kotlin-tab#performance).
-
-#### **Note**: It autommatically does the checking for you about the android version, so you don't need to worry about it.
 
 ## iOS
 
