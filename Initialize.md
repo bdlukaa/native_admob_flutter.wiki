@@ -87,7 +87,7 @@ If you want to test ads in your app as you're developing, follow the steps below
    I/Ads: Use RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231")) to get test ads on this device."
    ```
    Copy your test device ID to your clipboard. (In the example above, the device ID is `33BE2250B43518CCDA7DE426D04EE231`)
-3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])`
+3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])`\
    **⭐**: Be sure to remove the code that sets these test device IDs before you release your app.
 4. Hot restart your app. If the ad is a Google ad, you'll see a Test Ad label centered at the top of the ad (banner, interstitial, or rewarded video). For native advanced ads, the headline asset is prepended with the string 'Test mode':
    | Android test ad | Native test ad |
