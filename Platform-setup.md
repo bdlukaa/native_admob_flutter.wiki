@@ -24,7 +24,7 @@ Add your ADMOB App ID ([How to find it?](https://support.google.com/admob/answer
 
 ### Change minSdkVersion
 
-If you'll use `NativeAds`, change `minSdkVersion` to `19` or higher. It's the minimum sdk version required by flutter to use a PlatformView. [Learn more](https://flutter.dev/docs/development/platform-integration/platform-views#on-the-platform-side)
+If you'll use `NativeAds` or `BannerAds` (Platform View Ads), change `minSdkVersion` to `19` or higher. It's the minimum sdk version required by flutter to use a PlatformView. [Learn more](https://flutter.dev/docs/development/platform-integration/platform-views#on-the-platform-side)
 
 ```groovy
 android {
