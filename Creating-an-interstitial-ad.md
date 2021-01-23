@@ -4,7 +4,8 @@ Interstitial ads are full-screen ads that cover the interface of their host app.
 # Creating an ad object
 To create an interstitial ad, use the class `InterstitialAd`:
 ```dart
-InterstitialAd interstitialAd = InterstitialAd();
+// You can set the unit id on the constructor
+InterstitialAd interstitialAd = InterstitialAd(/* MobileAds.interstitialAdVideoTestUnitId */);
 ```
 A single InterstitialAd object can be used to request and display multiple interstitial ads, so you only `need` to construct it once.
 
