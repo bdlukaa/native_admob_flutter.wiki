@@ -1,7 +1,23 @@
-Welcome to the native_admob_flutter wiki!
+<div>
+  <h1 align="center">native_admob_flutter</h1>
+  <p align="center" >
+    <a title="Pub" href="https://pub.dartlang.org/packages/native_admob_flutter" >
+      <img src="https://img.shields.io/pub/v/native_admob_flutter.svg?style=popout&include_prereleases" />
+    </a>
+    <a title="Github License">
+      <img src="https://img.shields.io/github/license/bdlukaa/native_admob_flutter" />
+    </a>
+    <a title="PRs are welcome">
+      <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" />
+    </a>
+  </p>
+  <p align="center">
+    This is a library to help you to create native, banner, interstitial and rewarded ads entirely in dart (flutter) using the AdMOB sdk
+  </p>
+</div>
 
-This is a library to help you to create native ads and banner ads entirely in dart (flutter)
-
+| [Get started: Platform setup](Platform-setup) |
+| --------------------------------------------- |
 
 ## Contribute for maintenance
 I've been maintaining this package for quite a long time and blowing up slowly. If you could help me cheer up, buying me a cup of coffee would give me more energy and make my life happier :)
@@ -26,7 +42,3 @@ The code for these can be found in [example](https://github.com/bdlukaa/native_a
 | ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/banner/adaptive_banner.png) | ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/banner/standart_banner.png) |
 
 The code for these can be found in [example](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/banner_ads.dart)
-
-***
-| [Get started: Platform setup](Platform-setup) |
-| --------------------------------------------- |
