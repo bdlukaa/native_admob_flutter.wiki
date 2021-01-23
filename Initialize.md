@@ -50,22 +50,23 @@ You can find a complete example [here](https://github.com/bdlukaa/native_admob_f
 
 When building and testing your apps, make sure you use test ads rather than live, production ads. Failure to do so can lead to suspension of your account.
 
+Test Ids for Android and iOS are different. You can find the list for each here:
+ - [Android Test Ad Ids](https://developers.google.com/admob/android/test-ads#sample_ad_units)
+ - [iOS Test Ad Ids](https://developers.google.com/admob/ios/test-ads#demo_ad_units)
+
 Test Ids:
- - App ID: `ca-app-pub-3940256099942544~3347511713`
- - Native Unit ID: `ca-app-pub-3940256099942544/2247696110`
+ - Native Unit ID: `MobileAds.nativeAdTestUnitId` or `MobileAds.nativeAdVideoTestUnitId`
    | [Next: Creating a native ad](Creating-a-native-ad) |
    | -------------------------------------------------- |
- - Banner Unit ID: `ca-app-pub-3940256099942544/6300978111`
+ - Banner Unit ID: `MobileAds.bannerAdTestUnitId`
    | [Next: Creating a banner ad](Creating-a-banner-ad) |
    | -------------------------------------------------- |
-- Interstitial Unit ID: `ca-app-pub-3940256099942544/1033173712`
+- Interstitial Unit ID: `MobileAds.interstitialAdTestUnitId` or `MobileAds.interstitialAdVideoTestUnitId`
    | [Next: Creating an interstitial ad](Creating-an-interstitial-ad) |
    | ---------------------------------------------------------------- |
-- Rewarded Unit ID: `ca-app-pub-3940256099942544/5224354917`
+- Rewarded Unit ID: `MobileAds.rewardedAdTestUnitId`
    | [Next: Creating a rewarded ad](Creating-a-rewarded-ad) |
    | ------------------------------------------------------ |
-
-See all the test unit ids [here](https://developers.google.com/admob/android/test-ads#sample_ad_units)
 
 They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
 
@@ -83,16 +84,24 @@ For a simple, non-programmatic way to add a test device and test new or existing
 If you want to test ads in your app as you're developing, follow the steps below to programmatically register your test device.
 1. Load your ads-integrated app and make an ad request.
 2. Check the logcat output for a message that looks like the one below, which shows you your device ID and how to add it as a test device:
-   ```
+   - Android: 
+   ```console
    I/Ads: Use RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231")) to get test ads on this device."
    ```
-   Copy your test device ID to your clipboard. (In the example above, the device ID is `33BE2250B43518CCDA7DE426D04EE231`)
-3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])`\
+   - iOS:
+   ```console
+   <Google> To get test ads on this device, set:
+   GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers =
+   @[ @"2077ef9a63d2b398840261c8221a0c9b" ];
+   ```
+   Copy your test device ID to your clipboard. (In the example above, the device ID is, in Android, `33BE2250B43518CCDA7DE426D04EE231`, and in iOS, `2077ef9a63d2b398840261c8221a0c9b`)
+3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])` for android and `MobileAds.setTestDeviceIds(['2077ef9a63d2b398840261c8221a0c9b'])` for iOS.\
+   **NOTE**: The ids mentioned are just examples, you should put the id that your console shows.\
    **⭐**: Be sure to remove the code that sets these test device IDs before you release your app.
 4. Hot restart your app. If the ad is a Google ad, you'll see a Test Ad label centered at the top of the ad (banner, interstitial, or rewarded video). For native advanced ads, the headline asset is prepended with the string 'Test mode':
-   | Android test ad | Native test ad |
-   | --------------- | -------------- |
-   | ![]()![](https://developers.google.com/admob/images/android-testad-0.png) | ![](https://developers.google.com/admob/images/native-testad.png) |
+   | Android test ad | iOS test ad | Native test ad |
+   | --------------- | ----------- |-------------- |
+   | ![]()![](https://developers.google.com/admob/images/android-testad-0.png) | ![](https://developers.google.com/admob/images/ios-testad-0.png) | ![](https://developers.google.com/admob/images/native-testad.png) |
 
 ## Enabling hybrid composition for android
 
