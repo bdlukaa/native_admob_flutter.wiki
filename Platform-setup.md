@@ -49,6 +49,29 @@ android {
 iOS is currently not supported (I don't have an Apple environment :/).
 Feel free to [create a pull request](https://github.com/bdlukaa/native_admob_flutter/pulls) with the implementation for it :)
 
+### [Update your Info.plist](https://developers.google.com/admob/ios/quick-start#update_your_infoplist)
+Update your app's `Info.plist` file to add two keys:
+  1. A `GADApplicationIdentifier` key with a string value of your AdMob app ID ([identified in the AdMob UI](https://support.google.com/admob/answer/7356431)).
+  2. A `SKAdNetworkItems` key with Google's `SKAdNetworkIdentifier` value of `cstr6suwn9.skadnetwork`.
+
+```xml
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-3940256099942544~1458002511</string>
+<key>SKAdNetworkItems</key>
+  <array>
+    <dict>
+      <key>SKAdNetworkIdentifier</key>
+      <string>cstr6suwn9.skadnetwork</string>
+    </dict>
+  </array>
+```
+Or, edit it in the property list editor:
+![](https://developers.google.com/admob/images/ios/quick_start_skadnetwork.png)
+
+**Key Point**: In a real app, it is important that you use your `actual AdMob app ID`, not the one listed above. If you're just looking to experiment with the SDK in a Hello World app, though, you can use the sample app ID shown above.
+
+**Important**: This step is required. Failure to do so results in a crash with the message: `The Google Mobile Ads SDK was initialized incorrectly`.
+
 ***
 | [Next: Initialize](Initialize) |
 | ------------------------------ |
