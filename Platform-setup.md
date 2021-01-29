@@ -22,6 +22,16 @@ Add your ADMOB App ID ([How to find it?](https://support.google.com/admob/answer
 
 **Important**: This step is required. Failure to add this `<meta-data>` tag results in a crash with the message: `The Google Mobile Ads SDK was initialized incorrectly`.
 
+Add the internet permission:
+```xml
+<manifest>
+  <application>
+    ...
+  </application>
+  <uses-permission android:name="android.permission.INTERNET" />
+</manifest>
+```
+
 ### Change minSdkVersion
 
 If you'll use `NativeAds` or `BannerAds` (Platform View Ads), change `minSdkVersion` to `19` or higher. It's the minimum sdk version required by flutter to use a PlatformView. [Learn more](https://flutter.dev/docs/development/platform-integration/platform-views#on-the-platform-side)
