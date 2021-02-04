@@ -68,7 +68,7 @@ Test Ids:
    | [Next: Creating a Rewarded Ad](Creating-a-rewarded-ad) |
    | ------------------------------------------------------ |
 - App Open Unit ID: `MobileAds.appOpen`:
-   | [Next: Creatign an App Open Ad](Creating-an-app-open-ad) |
+   | [Next: Creating an App Open Ad](Creating-an-app-open-ad) |
    | -------------------------------------------------------- |
 
 They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
