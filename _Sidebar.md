@@ -16,6 +16,8 @@
 ### Rewarded
 - [Create a rewarded ad](Creating-a-rewarded-ad)
 - [Pre-load a rewarded ad](Pre-load-a-rewarded-ad)
+### App open
+- [Create an app open ad](Creating-an-app-open-ad)
 
 ---
 - [TODO](TODO)
