@@ -48,7 +48,11 @@ You can find a complete example [here](https://github.com/bdlukaa/native_admob_f
 
 ## Always test with test ads
 
-When building and testing your apps, make sure you use test ads rather than live, production ads. Failure to do so can lead to suspension of your account.
+When building and testing your apps, make sure you use test ads rather than live, production ads. Failure to do so can lead to suspension of your account. We'll tell you if you're using a production ad with the following message:
+```
+It is highly recommended to use test ads in for testing instead of production ads
+Failure to do so can lead in to the suspension of your account
+```
 
 Test Ids for Android and iOS are different. You can find the list for each here:
  - [Android Test Ad Ids](https://developers.google.com/admob/android/test-ads#sample_ad_units)
