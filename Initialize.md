@@ -13,23 +13,29 @@ String get nativeAdUnitId {
 
 String get bannerAdUnitId {
   /// Always test with test ads
-  if (kDebugmode)
+  if (kDebugMode)
     return MobileAds.bannerAdTestUnitId;
   else return 'you-banner-ad-unit-id';
 }
 
 String get interstitialAdUnitId {
   /// Always test with test ads
-  if (kDebugmode)
+  if (kDebugMode)
     return MobileAds.interstitialAdTestUnitId;
   else return 'you-interstitial-ad-unit-id';
 }
 
 String get rewardedAdUnitId {
   /// Always test with test ads
-  if (kDebugmode)
+  if (kDebugMode)
     return MobileAds.rewardedAdTestUnitId;
   else return 'you-interstitial-ad-unit-id';
+}
+
+String get appOpenAdUnitId {
+  /// Always test with test ads
+  if (kDebugMode) return MobileAds.appOpenAdTestUnitId;
+  else return 'you-app-open-ad-unit-id';
 }
 
 void main() {
@@ -40,10 +46,19 @@ void main() {
     bannerAdUnitId: bannerAdUnitId,
     interstitialAdUnitId: interstitialAdUnitId,
     rewardedAdUnitId: rewardedAdUnitId,
+    appOpenAdUnitId: appOpenAdUnitId,
   );
   runApp(MyApp());
 }
 ```
+
+You can always change the default ad unit id by using the setter `MobileAds.nativeAdUnitId`. Avaiable options:
+  - `MobileAds.nativeAdUnitId = ...`
+  - `MobileAds.bannerAdUnitId = ...`
+  - `MobileAds.interstitialAdUnitId = ...`
+  - `MobileAds.rewardedAdUnitId = ...`
+  - `MobileAds.appOpenAdUnitId = ...`
+
 You can find a complete example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/main.dart)
 
 ## Always test with test ads
