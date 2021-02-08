@@ -1,4 +1,3 @@
-## Interstitial Ads
 Interstitial ads are full-screen ads that cover the interface of their host app. They're typically displayed at natural transition points in the flow of an app, such as between scrrens or during the pause between levels in a game. When an app shows an interstitial ad, the user has the choice to either tap on the ad and continue to its destination or close it and return to the app.
 
 # Creating an ad object
@@ -51,14 +50,15 @@ interstitialAd.onEvent.listen((e) {
       final errorCode = e.values.first;
       print('loadFailed $errorCode');
       break;
-    case InterstitialAdEvent.opened:
-      print('ad opened');
+    case InterstitialAdEvent.showed:
+      print('ad showed');
       break;
     case InterstitialAdEvent.closed:
       print('ad closed');
       break;
-    case InterstitialAdEvent.clicked;
-      print('clicked');
+    case InterstitialAdEvent.failedToShow;
+      final errorCode = e.values.first;
+      print('ad failed to show $errorCode');
       break;
     default:
       break;
