@@ -42,5 +42,5 @@ NativeAd(
 You can use the controller to have better control on Ad Events.
 
 ***
-| [Next: Using the controller and listening to events](Using-the-controller-and-listening-to-events) |
-| -------------------------------------------------------------------------------------------------- |
+| [Next: Using the controller and listening to events](Using-the-controller-and-listening-to-native-events) |
+| --------------------------------------------------------------------------------------------------------- |
