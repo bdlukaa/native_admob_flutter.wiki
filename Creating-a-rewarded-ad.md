@@ -86,25 +86,4 @@ rewardedAd.onEvent.listen((e) {
 
 #### Do NOT show a new ad in `RewardedAdEvent.closed`, because it'll become infinite.
 
-## Using rewarded ads more than once
-A `RewardedAd` object can be used only once until it become useless, that means you need to create a new `RewardedAd` everytime you need to use it again:
-```dart
-RewardedAd gameOverRewardedAd, extraCoinsRewardedAd;
-void onPressed() async {
-  extraCoinsRewardedAd = RewardedAd();
-  await rewardedAd.load();
-  gameOverRewardedAd = RewardedAd();
-  await gameOverRewardedAd.load();
-}
-```
-
-If you need more than one, there's gonna be too many boilerplate code. To avoid that, you can just call `RewardedAd.createAndLoad()`:
-```dart
-void onPressed() async { 
-  gameOverRewardedAd = await RewardedAd.createAndLoad();
-  // Use `..show()` if you need to show the ad as soon as it's ready
-  extraCoinsRewardedAd = (await RewardedAd.createAndLoad())..show();
-}
-```
-
 You can find a full example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/full_screen_ads.dart)
