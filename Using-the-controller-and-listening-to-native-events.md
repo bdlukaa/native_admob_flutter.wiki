@@ -78,7 +78,7 @@ void initState() {
 }
 ```
 
-### Listen to video events
+### Video events
 
 Video events thrown by a Native Video Ad. The fastest way to get a native video ad is using the video ad test unit id: `MobileAds.nativeVideoAdTestUnitId`
 
@@ -101,8 +101,11 @@ void initState() {
       case AdVideoEvent.end:
         print('video finished');
         break;
-      case AdVideoEvent.mute;
+      case AdVideoEvent.muted;
         print('video muted');
+        break;
+      case AdVideoEvent.unmuted;
+        print('video unmuted');
         break;
       default:
         break;
