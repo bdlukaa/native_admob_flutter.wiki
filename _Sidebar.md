@@ -1,6 +1,7 @@
 - [Home](home)
 - [Platform setup](Platform-setup)
 - [Initialize](Initialize)
+- [Error codes](Ad-error-codes)
 ### Native
 - [Create a native ad](Creating-a-native-ad)
 - [Using AdBuilder and Placeholders](Native-Ad-builder-and-placeholders)
