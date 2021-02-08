@@ -80,7 +80,13 @@ void initState() {
 
 ### Video events
 
-Video events thrown by a Native Video Ad. The fastest way to get a native video ad is using the video ad test unit id: `MobileAds.nativeVideoAdTestUnitId`
+Video events thrown by a Native Video Ad. The fastest way to get a native video ad is using the video ad test unit id: `MobileAds.nativeVideoAdTestUnitId`. Avaiable events:
+- start
+- play
+- pause
+- end
+- muted
+- unmuted
 
 ```dart
 @override
