@@ -35,6 +35,19 @@ controller.load(
 
 ## Listen to events
 
+You can listen to events to have a better control over an ad. 
+You can listen to events using:
+  - `controller.onEvent.listen`
+  - `controller.onVideoEvent.listen`
+
+### Common events
+Common events are events that aren't thrown by a video. Avaiable events:
+- loading
+- loaded
+- loadFailed
+- muted
+- undefined
+
 ```dart
 @override
 void initState() {
@@ -52,12 +65,6 @@ void initState() {
           final errorCode = e.values.first;
           print('loadFailed $errorCode');
           break;
-        case NativeAdEvent.impression:
-          print('ad rendered');
-          break;
-        case NativeAdEvent.clicked;
-          print('clicked');
-          break;
         case NativeAdEvent.muted:
           showDialog(
             ...,
@@ -71,7 +78,9 @@ void initState() {
 }
 ```
 
-## Listen to video events
+### Listen to video events
+
+Video events thrown by a Native Video Ad. The fastest way to get a native video ad is using the video ad test unit id: `MobileAds.nativeVideoAdTestUnitId`
 
 ```dart
 @override
