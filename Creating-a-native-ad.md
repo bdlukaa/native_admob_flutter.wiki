@@ -125,9 +125,6 @@ NativeAd(
 ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/full_size_ad.png)
 ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/middle_size_ad.png)
 
-### Native Video Ad (wait until the gif loads)
-![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/native_video_ad.gif)
-
 The code for these can be found in [example](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/native_ads.dart)
 
 ***
