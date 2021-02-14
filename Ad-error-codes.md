@@ -1,3 +1,54 @@
+## Handling errors
+Errors can be handled by any ads by listening to their events
+
+### Interstitial, Rewarded and App Open Ads
+
+```dart
+ad.onEvent.listen((e) {
+  final event = e.keys.first;
+  switch (event) {
+    case InterstitialAdEvent.loadFailed:
+      final error = e.values.first;
+      print('load failed: ${error.code}');
+      break;
+    case InterstitialAdEvent.showFailed:
+      final error = e.values.first;
+      print('show failed: ${error.code}');
+      break;
+    default:
+      break;
+  }
+});
+```
+
+Instead of `InterstitialAdEvent`, you can use:
+  - `RewardedAdEvent` for Rewarded Ads
+  - `AppOpenEvent` for App Open Ads
+
+### Native and Banner Ads
+
+You must attach a controller to the ad widget.
+
+```dart
+final controller = NativeAdController(); /* or BannerAdController(), if you're using banner ad */
+
+Widget build(BuildContext context) {
+  return NativeAd(controller: controller); /* or BannerAd() */
+}
+
+ad.onEvent.listen((e) {
+  final event = e.keys.first;
+  switch (event) {
+    case NativeAdEvent.loadFailed: /* or BannerAdEvent */
+      final error = e.values.first;
+      print('load failed: ${error.code}');
+      break;
+    default:
+      break;
+  }
+});
+```
+
 ### [Common error codes](https://support.google.com/admob/thread/3494603?hl=en)
 0. Internal error
 > Something happened internally; for instance, an invalid response was received from the ad server
