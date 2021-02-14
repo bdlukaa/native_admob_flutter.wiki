@@ -1,13 +1,21 @@
-## Banner Ads
 Banner ads occupy a spot within an app's layout, either at the top or bottom of the device screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.
+
+### Consider using Native Ads over Banner Ads
+It's recommended to use `NativeAd`s over `BannerAd`s. A `NativeAd` is automatically adapted to the screen size, that means there will be no blank spaces in the borders and it'll fit when the screen is resized (or when the orientation changes). You can use the pre-built banner layout to use as a replacement to Banner Ads.
+
+- [How to create a Native Ad](https://github.com/bdlukaa/native_admob_flutter/wiki/Creating-a-native-ad#creating-an-ad)
+- [Example creating a Native Ad using the pre-built banner layout](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/native_ads.dart#L28)
+
+Output:\
+![Output](https://github.com/bdlukaa/native_admob_flutter/raw/master/screenshots/native/banner_size_ad.png)
 
 # Creating an ad
 To create an ad, use the widget `BannerAd`:
 ```dart
-BannerAd(size: BannerSize.BANNER)
+BannerAd(size: BannerSize.ADAPTIVE_BANNER)
 ```
 
-The default size is `ADAPTIVE_BANNER`
+[Here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/main.dart#L99)'s an example of how to use Banner Ads at the bottom of the screen (recommended spot), but above the bottom navigation bar
 
 ## [Adaptive Banners](https://developers.google.com/admob/android/banner/adaptive)
 Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device. Improving on smart banners, which only supported fixed heights, adaptive banners let developers specify the ad-width and use this to determine the optimal ad size.
