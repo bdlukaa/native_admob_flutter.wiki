@@ -6,7 +6,7 @@ To create a Rewarded Ad, use the class `RewardedAd`:
 ```dart
 RewardedAd rewardedAd = RewardedAd();
 ```
-A single `RewardedAd` object can be used to request and display `ONLY ONE` rewarded ad, so you need to construct one everytime you need to show a new ad.
+A single `RewardedAd` object can be used to request and display multiple interstitial ads, so you only `need` to construct it once.
 
 ## Load the ad
 In order to show an ad, it needs to be loaded first. You can use `load()` to load the ad:
@@ -28,6 +28,8 @@ FlatButton(
     // Load only if not loaded
     (!rewardedAd.isLoaded) await rewardedAd.load();
     (rewardedAd.isLoaded) rewardedAd.show();
+    // Load the ad again after it's shown
+    rewardedAd.load();
   },
 ),
 ```
@@ -76,7 +78,7 @@ rewardedAd.onEvent.listen((e) {
   final event = e.keys.first;
   switch (event) {
     case RewardedAdEvent.closed:
-      rewardedAd = RewardedAd()..load();
+      rewardedAd = RewardedAd.load();
       break;
     default:
        break;
