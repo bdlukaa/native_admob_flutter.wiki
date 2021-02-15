@@ -50,21 +50,26 @@ ad.onEvent.listen((e) {
 ```
 
 ### [Common error codes](https://support.google.com/admob/thread/3494603?hl=en)
-0. Internal error
-> Something happened internally; for instance, an invalid response was received from the ad server
-1. Invalid request
-> The ad request was invalid; for instance, the ad unit ID was incorrect
-2. Network error
-> The ad request was unsuccessful due to network connectivity
-3. No fill
-> The ad request was successful, but no ad was returned due to lack of ad inventory
+| Code | Name | Description
+| ---- | --------------- | - |
+| 0 | Internal error  | Something happened internally, usually, an invalid response is received from the server |
+| 1 | Invalid request | The request was invalid, usually, the ad unit ID was incorrect |
+| 2 | Network error   | The request was unsuccessful due to network connectivity |
+| 3 | No fill         | The request was successful, but no ad was returned due to lack of ad inventory |
 
-### From open ads
-1. Reused ad
-> You're reusing an ad. This will rarely happen because this error is handled by the plugin
-2. Ad not ready
-> The ad is not ready to be shown
-3. App not in foreground
-> The app must be in foreground so the ad can be shown
+[Learn more](https://support.google.com/admob/thread/3494603?hl=en)
 
-You can see the list for iOS error codes [here](https://developers.google.com/admob/ios/api/reference/Enums/GADErrorCode)
+### From full-screen ads
+These errors usually come from Rewarded, Interstitial and App Open ads when trying to show.
+| Code | Name | Description
+| ---- | --------------------- | ------------------------------------------------ |
+| 0    | Internal Error        | Indicates something unexpected happened internally. |
+| 1    | Ad reused             | Indicates the ad has already been shown.         |
+| 2    | Ad not ready          | Indicates the ad is not ready to be shown        |
+| 3    | App not in foreground | The app must be in foreground so it can be shown |
+
+List of errors for:
+  - [Android](https://developers.google.com/android/reference/com/google/android/gms/ads/FullScreenContentCallback#constant-summary)
+  - [iOS](https://developers.google.com/admob/ios/api/reference/Enums/GADErrorCode)
+
+**NOTE**: Error codes can be different on different platforms
