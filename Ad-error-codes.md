@@ -49,17 +49,17 @@ ad.onEvent.listen((e) {
 });
 ```
 
-### [Common error codes](https://support.google.com/admob/thread/3494603?hl=en)
+### [Load error codes](https://support.google.com/admob/thread/3494603?hl=en)
 | Code | Name | Description
 | ---- | --------------- | - |
-| 0 | Internal error  | Something happened internally, usually, an invalid response is received from the server |
-| 1 | Invalid request | The request was invalid, usually, the ad unit ID was incorrect |
-| 2 | Network error   | The request was unsuccessful due to network connectivity |
-| 3 | No fill         | The request was successful, but no ad was returned due to lack of ad inventory |
+| 0    | Internal error  | Something happened internally, usually, an invalid response is received from the server |
+| 1    | Invalid request | The request was invalid, usually, the ad unit ID was incorrect |
+| 2    | Network error   | The request was unsuccessful due to network connectivity |
+| 3    | No fill         | The request was successful, but no ad was returned due to lack of ad inventory |
 
 [Learn more](https://support.google.com/admob/thread/3494603?hl=en)
 
-### From full-screen ads
+### Show error codes (from full-screen ads)
 These errors usually come from Rewarded, Interstitial and App Open ads when trying to show.
 | Code | Name | Description
 | ---- | --------------------- | ------------------------------------------------ |
@@ -72,4 +72,4 @@ List of errors for:
   - [Android](https://developers.google.com/android/reference/com/google/android/gms/ads/FullScreenContentCallback#constant-summary)
   - [iOS](https://developers.google.com/admob/ios/api/reference/Enums/GADErrorCode)
 
-**NOTE**: Error codes can be different on different platforms
+**NOTE**: Error codes may differ on different platforms
