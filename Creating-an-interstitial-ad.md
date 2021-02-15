@@ -40,23 +40,23 @@ To further customize the behavior of your ad, you can hook onto a number of even
 interstitialAd.onEvent.listen((e) {
   final event = e.keys.first;
   switch (event) {
-    case InterstitialAdEvent.loading:
+    case FullScreenAdEvent.loading:
       print('loading');
       break;
-    case InterstitialAdEvent.loaded:
+    case FullScreenAdEvent.loaded:
       print('loaded');
       break;
-    case InterstitialAdEvent.loadFailed:
+    case FullScreenAdEvent.loadFailed:
       final errorCode = e.values.first;
       print('loadFailed $errorCode');
       break;
-    case InterstitialAdEvent.showed:
+    case FullScreenAdEvent.showed:
       print('ad showed');
       break;
-    case InterstitialAdEvent.closed:
+    case FullScreenAdEvent.closed:
       print('ad closed');
       break;
-    case InterstitialAdEvent.failedToShow;
+    case FullScreenAdEvent.failedToShow;
       final errorCode = e.values.first;
       print('ad failed to show $errorCode');
       break;
@@ -72,7 +72,7 @@ interstitialAd.onEvent.listen((e) {
 interstitialAd.onEvent.listen((e) {
   final event = e.keys.first;
   switch (event) {
-    case InterstitialAdEvent.closed:
+    case FullScreenAdEvent.closed:
       interstitialAd.load();
       break;
     default:
@@ -81,7 +81,7 @@ interstitialAd.onEvent.listen((e) {
 });
 ```
 
-#### Do NOT `show` a new ad in `InterstitialAdEvent.closed`, because it'll become infinite.
+#### Do NOT `show` a new ad in `FullScreenAdEvent.closed`, because it'll become infinite.
 
 You can find a complete example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/full_screen_ads.dart)
 
