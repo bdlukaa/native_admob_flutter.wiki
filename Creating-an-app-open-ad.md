@@ -55,22 +55,22 @@ appOpenAd.onEvent.listen((e) {
   final event = e.keys.first;
   // final info = e.values.first;
   switch (event) {
-    case AppOpenEvent.loading:
+    case FullScreenAdEvent.loading:
       print('loading');
       break;
-    case AppOpenEvent.loadFailed:
+    case FullScreenAdEvent.loadFailed:
       print('load failed');
       break;
-    case AppOpenEvent.loaded:
+    case FullScreenAdEvent.loaded:
       print('loaded');
       break;
-    case AppOpenEvent.showed:
+    case FullScreenAdEvent.showed:
       print('ad showed');
       break;
-    case AppOpenEvent.showFailed:
+    case FullScreenAdEvent.showFailed:
       print('show failed');
       break;
-    case AppOpenEvent.dismissed:
+    case FullScreenAdEvent.dismissed:
       // You may want to dismiss your loading screen here
       print('ad dismissed');
       break;
