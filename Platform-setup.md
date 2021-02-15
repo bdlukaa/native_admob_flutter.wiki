@@ -82,6 +82,14 @@ Or, edit it in the property list editor:
 
 **Important**: This step is required. Failure to do so results in a crash with the message: `The Google Mobile Ads SDK was initialized incorrectly`.
 
+### Consider adding a splash screen
+
+To avoid issues such as [#7](https://github.com/bdlukaa/native_admob_flutter/issues/7), it's recommended to add a splashscreen to your app.
+
+Useful links:
+  - https://pub.dev/packages/flutter_native_splash
+  - https://flutter.dev/docs/development/ui/advanced/splash-screen
+
 ***
 | [Next: Initialize](Initialize) |
 | ------------------------------ |
