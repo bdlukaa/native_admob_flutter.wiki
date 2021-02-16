@@ -1,5 +1,5 @@
 ## Global
-- [Support iOS](https://developers.google.com/admob/ios/native/start)
+- [Support iOS](https://developers.google.com/admob/ios/quick-start)
 - [Support Mediation](https://developers.google.com/admob/android/mediate)
 
 ## Native
