@@ -5,6 +5,10 @@ AdMOB only supports ads on mobile. Web and desktop are out of reach
 
 ## Android
 
+### Migrate to Embeeding v2
+
+If your flutter app was created before version 1.12, you may need to [migrate to embeeding v2](https://flutter.dev/go/android-project-migration), otherwise a message like `The plugin native_admob_flutter requires your app to be migrated to the Android embedding v2. Follow the steps on https://flutter.dev/go/android-project-migration and re-run this command. Exited (1)` can show up when trying to build the project.
+
 ### [Update your AndroidManifest.xml](https://developers.google.com/admob/android/quick-start#update_your_androidmanifestxml)
 Add your ADMOB App ID ([How to find it?](https://support.google.com/admob/answer/7356431)) in `AndroidManifest.xml`. [Learn more](https://developers.google.com/admob/android/quick-start#update_your_androidmanifestxml)
 
