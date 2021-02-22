@@ -41,7 +41,7 @@ String get appOpenAdUnitId {
 void main() {
   // Add this line if you will initialize it before runApp
   WidgetsFlutterBinding.ensureInitialized();
-  MobileAds.initialize(
+  await MobileAds.initialize(
     nativeAdUnitId: nativeAdUnitId,
     bannerAdUnitId: bannerAdUnitId,
     interstitialAdUnitId: interstitialAdUnitId,
