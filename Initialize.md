@@ -64,10 +64,7 @@ You can find a complete example [here](https://github.com/bdlukaa/native_admob_f
 ## Always test with test ads
 
 When building and testing your apps, make sure you use test ads rather than live, production ads. Failure to do so can lead to suspension of your account. We'll tell you if you're using a production ad with the following message:
-```
-It is highly recommended to use test ads in for testing instead of production ads
-Failure to do so can lead in to the suspension of your account
-```
+> It is highly recommended to use test ads in for testing instead of production ads. Failure to do so can lead in to the suspension of your account
 
 Test Ids for Android and iOS are different. You can find the list for each here:
  - [Android Test Ad Ids](https://developers.google.com/admob/android/test-ads#sample_ad_units)
@@ -107,15 +104,11 @@ If you want to test ads in your app as you're developing, follow the steps below
 1. Load your ads-integrated app and make an ad request.
 2. Check the logcat output for a message that looks like the one below, which shows you your device ID and how to add it as a test device:
    - Android: 
-   ```console
-   I/Ads: Use RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231")) to get test ads on this device."
-   ```
+   > I/Ads: Use RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231")) to get test ads on this device."
    - iOS:
-   ```console
-   <Google> To get test ads on this device, set:
+   > <Google> To get test ads on this device, set:
    GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers =
    @[ @"2077ef9a63d2b398840261c8221a0c9b" ];
-   ```
    Copy your test device ID to your clipboard. (In the example above, the device ID is, in Android, `33BE2250B43518CCDA7DE426D04EE231`, and in iOS, `2077ef9a63d2b398840261c8221a0c9b`)
 3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])` for android and `MobileAds.setTestDeviceIds(['2077ef9a63d2b398840261c8221a0c9b'])` for iOS.\
    **NOTE**: The ids mentioned are just examples, you should put the id that your console shows.\
