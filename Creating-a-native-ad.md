@@ -1,5 +1,9 @@
-## When to request native ads
+### When to request native ads
 Applications displaying native ads are free to request them in advance of when they'll actually be displayed. In many cases, this is the recommended practice. An app displaying a list of items with native ads mixed in, for example, can load native ads for the whole list, knowing that some will be shown only after the user scrolls the view and some may not be displayed at all.
+
+### Incompatibility with other admob dependencies
+
+Some users have related some incompatibilities with other admob plugins, such as [flutter_native_admob](https://pub.dev/packages/flutter_native_admob). The native ad view can be blank. See [#4](https://github.com/bdlukaa/native_admob_flutter/issues/4)
 
 # Creating an ad
 
