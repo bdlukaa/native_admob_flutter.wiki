@@ -3,6 +3,10 @@
 
 AdMOB only supports ads on mobile. Web and desktop are out of reach
 
+### Flutter
+
+It's recommended to create your projects with a flutter version greater than 1.22, otherwise the Native Ad can be blank. See [#4](https://github.com/bdlukaa/native_admob_flutter/issues/4) for more info.
+
 ## Android
 
 ### Migrate to Embeeding v2
