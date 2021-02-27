@@ -1,6 +1,6 @@
 ## Global
 - [Support iOS](https://developers.google.com/admob/ios/quick-start)
-- [Support Mediation](https://developers.google.com/admob/android/mediate)
+- [Add a flame example app](https://github.com/flame-engine/awesome-flame#projects)
 
 ## Native
 - Add interaction with the ad
