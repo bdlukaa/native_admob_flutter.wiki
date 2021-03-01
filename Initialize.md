@@ -133,6 +133,15 @@ Or you can enable it on initialization:
 MobileAds.initialize(useHybridComposition: true);
 ```
 
-It's enabled by default on Android 19 and on iOS. Note that on Android versions prior to Android 10 Hybrid Composition has some [performance drawbacks](https://flutter.dev/docs/development/platform-integration/platform-views?tab=android-platform-views-kotlin-tab#performance).
+It's enabled by default on Android 19 and on iOS (it's also enabled by default on Banner Ads. See [this](https://github.com/bdlukaa/native_admob_flutter/issues/16) for more info). Note that on Android versions prior to Android 10 Hybrid Composition has some [performance drawbacks](https://flutter.dev/docs/development/platform-integration/platform-views?tab=android-platform-views-kotlin-tab#performance).
+
+You can enable or disable it individually in the constructor of both Banner and Native Ads:
+
+```dart
+NativeAd(
+  useHybridComposition: false,
+  ...
+)
+```
 
 #### **Note**: It autommatically does the checking for you about the android version, so you don't need to worry about it.
