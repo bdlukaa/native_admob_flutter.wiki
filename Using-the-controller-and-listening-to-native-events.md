@@ -30,8 +30,11 @@ You can optionally use [`NativeAdOptions`](Native-Ad-Options) and set another `u
 controller.load(
   options: NativeAdOptions(...),
   unitId: yourUnitId,
+  loadTimeout: Duration(minutes: 1),
 );
 ```
+
+You can check if the ad is loading by calling `controller.isLoaded`
 
 ## Listen to events
 
