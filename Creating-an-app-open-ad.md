@@ -7,7 +7,7 @@ App open ads automatically show a small branding area so users know they're in y
 To create an App Open Ad, use the class `AppOpenAd`:
 ```dart
 // You can set the timout in the constructor
-AppOpenAd appOpenAd = AppOpenAd(/* Duration(minutes: 1) */);
+AppOpenAd appOpenAd = AppOpenAd(/*timeout: Duration(minutes: 1) */);
 ```
 A single `AppOpenAd` object can be used to load and show multiple ads, so you `need` to create it only once.
 
@@ -17,14 +17,14 @@ A single `AppOpenAd` object can be used to load and show multiple ads, so you `n
 
 To ensure you don't show an expired ad, add a `Duration` when creating the ad object:
 ```dart
-AppOpenAd appOpenAd = AppOpenAd(Duration(minutes: 30));
+AppOpenAd appOpenAd = AppOpenAd(timeout: Duration(minutes: 30));
 ```
 The default is a timeout of 1 hour (`Duration(hours: 1)`).
 
 ## [Load the ad](https://developers.google.com/admob/android/app-open-ads#load_ad)
 In order to show an ad, it needs to be loaded first. You can use `load()` to load it:
 ```dart
-appOpenAd.load();
+appOpenAd.load(loadTimeout: Duration(minutes: 1));
 ```
 Or you can load it right when you initialize it:
 ```dart
@@ -40,8 +40,8 @@ FlatButton(
   child: Text('Show App Open Ad'),
   color: Colors.lime,
   onPressed: () async {
-    if (!appOpenAd.isAvaiable) await appOpenAd.load();
-    if (appOpenAd.isAvaiable) {
+    if (!appOpenAd.isAvailable) await appOpenAd.load();
+    if (appOpenAd.isAvailable) {
        await appOpenAd.show();
        appOpenAd.load();
     }
