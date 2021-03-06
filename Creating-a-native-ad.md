@@ -125,6 +125,10 @@ NativeAd(
 
 [Learn more](https://support.google.com/admob/answer/6240809)
 
+### Hot reload
+
+When creating the layout builder, hot reload is supported but it's not as fast as flutter's hot reload (3x slower). This happens because this plugin is backed by Platform Views, and it request an UI update everytime the layout is changed.
+
 ## Screenshots
 ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/full_size_ad.png)
 ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/middle_size_ad.png)
