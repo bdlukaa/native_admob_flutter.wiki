@@ -1,11 +1,19 @@
 - [x] Android
-- [ ] iOS
+- [x] iOS
 
 AdMOB only supports ads on mobile. Web and desktop are out of reach
 
-### Flutter
+## Flutter
 
 It's recommended to create your projects with a flutter version greater than 1.22, otherwise the Native Ad can be blank. See [#4](https://github.com/bdlukaa/native_admob_flutter/issues/4) for more info.
+
+### Consider adding a splash screen
+
+To avoid issues such as [#7](https://github.com/bdlukaa/native_admob_flutter/issues/7), it's recommended to add a splashscreen to your app.
+
+Useful links:
+  - https://pub.dev/packages/flutter_native_splash
+  - https://flutter.dev/docs/development/ui/advanced/splash-screen
 
 ## Android
 
@@ -64,9 +72,6 @@ android {
 
 ## iOS
 
-iOS is currently not supported (I don't have an Apple environment :/).
-Feel free to [create a pull request](https://github.com/bdlukaa/native_admob_flutter/pulls) with the implementation for it :)
-
 ### [Update your Info.plist](https://developers.google.com/admob/ios/quick-start#update_your_infoplist)
 Update your app's `Info.plist` file to add two keys:
   1. A `GADApplicationIdentifier` key with a string value of your AdMob app ID ([identified in the AdMob UI](https://support.google.com/admob/answer/7356431)).
@@ -89,14 +94,6 @@ Or, edit it in the property list editor:
 **Key Point**: In a real app, it is important that you use your `actual AdMob app ID`, not the one listed above. If you're just looking to experiment with the SDK in a Hello World app, though, you can use the sample app ID shown above.
 
 **Important**: This step is required. Failure to do so results in a crash with the message: `The Google Mobile Ads SDK was initialized incorrectly`.
-
-### Consider adding a splash screen
-
-To avoid issues such as [#7](https://github.com/bdlukaa/native_admob_flutter/issues/7), it's recommended to add a splashscreen to your app.
-
-Useful links:
-  - https://pub.dev/packages/flutter_native_splash
-  - https://flutter.dev/docs/development/ui/advanced/splash-screen
 
 ***
 | [Next: Initialize](Initialize) |
