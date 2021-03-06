@@ -1,3 +1,7 @@
+## Developer's note
+
+This plugin has so many limitations when it comes from designing layouts. If you need to create very complex layouts, try using [google_mobile_ads](https://pub.dev/packages/google_mobile_ads#native-ads). This only supports linear layouts.
+
 ### When to request native ads
 Applications displaying native ads are free to request them in advance of when they'll actually be displayed. In many cases, this is the recommended practice. An app displaying a list of items with native ads mixed in, for example, can load native ads for the whole list, knowing that some will be shown only after the user scrolls the view and some may not be displayed at all.
 
@@ -128,6 +132,10 @@ NativeAd(
 ### Hot reload
 
 When creating the layout builder, hot reload is supported but it's not as fast as flutter's hot reload (3x slower). This happens because this plugin is backed by Platform Views, and it request an UI update everytime the layout is changed.
+
+### Limitations
+
+- You can only create line-based layouts (`AdLinearLayout`), that means you can't put one view on top of another.
 
 ## Screenshots
 ![](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/full_size_ad.png)
