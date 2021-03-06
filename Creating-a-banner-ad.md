@@ -1,9 +1,5 @@
 Banner ads occupy a spot within an app's layout, either at the top or bottom of the device screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.
 
-### Issue with Virtual Display on Android
-
-As of version 0.9.0, Banner ad is only working with hybrid composition. Because of that, it is enabled by default (v0.9.4). See [issues/16](https://github.com/bdlukaa/native_admob_flutter/issues/16) for more info.
-
 ### Consider using Native Ads over Banner Ads
 It's recommended to use `NativeAd`s over `BannerAd`s. A `NativeAd` is automatically adapted to the screen size, that means there will be no blank spaces in the borders and it'll fit when the screen is resized (or when the orientation changes). You can use the pre-built banner layout to use as a replacement to Banner Ads.
 
