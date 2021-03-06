@@ -4,19 +4,19 @@ Interstitial ads are full-screen ads that cover the interface of their host app.
 To create an interstitial ad, use the class `InterstitialAd`:
 ```dart
 // You can set the unit id on the constructor
-InterstitialAd interstitialAd = InterstitialAd(/* MobileAds.interstitialAdVideoTestUnitId */);
+InterstitialAd interstitialAd = InterstitialAd(/* unitId: MobileAds.interstitialAdVideoTestUnitId */);
 ```
 A single InterstitialAd object can be used to request and display multiple interstitial ads, so you only `need` to construct it once.
 
 ## Load the ad
 In order to show an ad, it needs to be loaded first. You can use `load()` to load the ad:
 ```dart
-interstitialAd.load()
+interstitialAd.load();
 ```
 
 You can load an ad right when you initalize the ad:
 ```dart
-InterstitialAd interstitialAd = InterstitialAd()..load();
+InterstitialAd interstitialAd = InterstitialAd()..load(timeout: Duration(minutes: 1));
 ```
 
 ## Show the ad
@@ -27,8 +27,8 @@ FlatButton(
   child: Text('Open interstitial ad'),
   onPressed: () async {
     // Load only if not loaded
-    (!interstitialAd.isLoaded) await interstitialAd.load();
-    (interstitialAd.isLoaded) interstitialAd.show();
+    (!interstitialAd.isAvailable) await interstitialAd.load();
+    (interstitialAd.isAvailable) interstitialAd.show();
   },
 ),
 ```
