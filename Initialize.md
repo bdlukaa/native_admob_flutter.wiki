@@ -145,3 +145,40 @@ NativeAd(
 ```
 
 #### **Note**: It autommatically does the checking for you about the android version, so you don't need to worry about it.
+
+## [Request App Tracking Transparency Authorization for iOS](https://developers.google.com/admob/ios/ios14#request)
+
+To display the App Tracking Transparency authorization request for accessing the IDFA, update your Info.plist to add the NSUserTrackingUsageDescription key with a custom message describing your usage. Here is an example description text:
+
+```xml
+<key>NSUserTrackingUsageDescription</key>
+<string>This identifier will be used to deliver personalized ads to you.</string>
+```
+
+![](https://developers.google.com/admob/images/idfa/editor.png)
+
+The usage description appears in the App Tracking Transparency dialog box:
+
+![](https://developers.google.com/admob/images/idfa/att-iOS.png)
+
+To present the authorization request, call `MobileAds.requestTrackingAuthorization()`. We recommend waiting for the completion callback prior to loading ads so that if the user grants the App Tracking Transparency permission, the Google Mobile Ads SDK can use the IDFA in ad requests:
+
+```dart
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await MobileAds.initialize();
+  final status = await MobileAds.requestTrackingAuthorization();
+
+  runApp(MyApp());
+}
+```
+
+**KEY POINT**: For a better user experience, we recommend adding an explainer preceding the call to `requestTrackingAuthorization`: to clarify the permission and data usage to users.
+
+This has no effect on Android!
+
+### Possible `status` values
+0. `TrackingAuthorizationStatus.notDetermined`: The value returned if a user has not yet received a request to authorize access to app-related data that can be used for tracking the user or the device.
+1. `TrackingAuthorizationStatus.restricted`: The value returned if authorization to access app-related data that can be used for tracking the user or the device is restricted.
+2. `TrackingAuthorizationStatus.denied`: The value returned if the user denies authorization to access app-related data that can be used for tracking the user or the device.
+3. `TrackingAuthorizationStatus.authorized`: The value returned if the user authorizes access to app-related data that can be used for tracking the user or the device.
