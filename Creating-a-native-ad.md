@@ -1,3 +1,5 @@
+Native Ads are supported only on Android!
+
 ## Developer's note
 
 This plugin has so many limitations when it comes from designing layouts. If you need to create very complex layouts, try using [google_mobile_ads](https://pub.dev/packages/google_mobile_ads#native-ads). This only supports linear layouts.
