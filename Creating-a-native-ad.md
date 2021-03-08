@@ -1,8 +1,14 @@
-Native Ads are supported only on Android!
-
-## Developer's note
+### Developer's note
 
 This plugin has so many limitations when it comes from designing layouts. If you need to create very complex layouts, try using [google_mobile_ads](https://pub.dev/packages/google_mobile_ads#native-ads). This only supports linear layouts.
+
+Native Ads are supported only on Android!
+
+---
+
+Native ads are ad assets that are presented to users via UI components that are native to the platform. They can be formatted to match the visual design of the user experience in which they live. In coding terms, this means that when a native ad loads, your app receives a `NativeAd` object that contains its assets, and the app (rather than the Google Mobile Ads SDK) is then responsible for displaying them.
+
+Broadly speaking, there are two parts to successfully implementing Native Ads: loading an ad via the SDK and displaying the ad content in your app.
 
 ### When to request native ads
 Applications displaying native ads are free to request them in advance of when they'll actually be displayed. In many cases, this is the recommended practice. An app displaying a list of items with native ads mixed in, for example, can load native ads for the whole list, knowing that some will be shown only after the user scrolls the view and some may not be displayed at all.
