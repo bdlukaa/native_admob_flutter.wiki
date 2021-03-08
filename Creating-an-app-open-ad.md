@@ -33,6 +33,22 @@ AppOpenAd appOpenAd = AppOpenAd()..load();
 
 `load()` returns a `Future<bool>` that completes when the load completed (`true`) or failed (`false`)
 
+### Ad orientation
+
+You can set the ad orientation when loading:
+
+```dart
+ad.load(
+  orientation: AppOpenAd.ORIENTATION_PORTRAIT
+);
+```
+
+Available values:
+1. `ORIENTATION_PORTRAIT`
+2. `ORIENTATION_LANDSCAPE`
+
+#### NOTE: The plugin automatically does the checking for you, so you don't need to worry about it
+
 ## [Show the ad](https://developers.google.com/admob/android/app-open-ads#show_ad)
 To show an app open ad, use the `isAvaiable` method to verify that it's done loading, then call `show()`. The interstitial ad from the previous code example could be shown in a button's onPressed like this:
 ```dart
@@ -43,6 +59,7 @@ FlatButton(
     if (!appOpenAd.isAvailable) await appOpenAd.load();
     if (appOpenAd.isAvailable) {
        await appOpenAd.show();
+       // Load a new ad right after the other one was closed
        appOpenAd.load();
     }
   },
