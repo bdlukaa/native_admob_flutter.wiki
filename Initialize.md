@@ -38,6 +38,13 @@ String get appOpenAdUnitId {
   else return 'you-app-open-ad-unit-id';
 }
 
+String get rewardedInterstitialAdUnitId {
+  /// Always test with test ads
+  if (kDebugMode)
+    return MobileAds.rewardedInterstitialAdTestUnitId;
+  else return 'you-interstitial-ad-unit-id';
+}
+
 void main() {
   // Add this line if you will initialize it before runApp
   WidgetsFlutterBinding.ensureInitialized();
@@ -47,6 +54,7 @@ void main() {
     interstitialAdUnitId: interstitialAdUnitId,
     rewardedAdUnitId: rewardedAdUnitId,
     appOpenAdUnitId: appOpenAdUnitId,
+    rewardedInterstitialAdUnitId: rewardedInterstitialAdUnitId,
   );
   runApp(MyApp());
 }
@@ -58,6 +66,7 @@ You can always change the default ad unit id by using the setter `MobileAds.nati
   - `MobileAds.interstitialAdUnitId = ...`
   - `MobileAds.rewardedAdUnitId = ...`
   - `MobileAds.appOpenAdUnitId = ...`
+  - `MobileAds.rewardedInterstitialAdUnitId = ...`
 
 You can find a complete example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/main.dart)
 
@@ -83,9 +92,12 @@ Test Ids:
 - Rewarded Unit ID: `MobileAds.rewardedAdTestUnitId`
    | [Next: Creating a Rewarded Ad](Creating-a-rewarded-ad) |
    | ------------------------------------------------------ |
-- App Open Unit ID: `MobileAds.appOpen`:
+- App Open Unit ID: `MobileAds.appOpenAdTestUnitId`:
    | [Next: Creating an App Open Ad](Creating-an-app-open-ad) |
    | -------------------------------------------------------- |
+- Rewarded Interstitial Unit ID: `MobileAds.rewardedInterstitialAdTestUnitId`:
+   | [Next: Creating a Rewarded Interstitial Ad](Creating-a-rewarded-interstitial-ad) |
+   | -------------------------------------------------------------------------------- |
 
 They've been specially configured to return test ads for every request, and you're free to use it in your own apps while coding, testing, and debugging. Just make sure you replace it with your own ad unit ID before publishing your app.
 
@@ -113,7 +125,7 @@ If you want to test ads in your app as you're developing, follow the steps below
 3. Call `MobileAds.setTestDeviceIds(['33BE2250B43518CCDA7DE426D04EE231'])` for android and `MobileAds.setTestDeviceIds(['2077ef9a63d2b398840261c8221a0c9b'])` for iOS.\
    **NOTE**: The ids mentioned are just examples, you should put the id that your console shows.\
    **⭐**: Be sure to remove the code that sets these test device IDs before you release your app.
-4. You can optionally check `MobileAds.isTestDevice()` to confirm that your device was properly added as a test device.
+4. On android, you can optionally check `MobileAds.isTestDevice()` to confirm that your device was properly added as a test device.
 5. Hot restart your app. If the ad is a Google ad, you'll see a Test Ad label centered at the top of the ad (banner, interstitial, or rewarded video). For native advanced ads, the headline asset is prepended with the string 'Test mode':
    | Android test ad | iOS test ad | Native test ad |
    | --------------- | ----------- |-------------- |
