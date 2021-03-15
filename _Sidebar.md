@@ -18,6 +18,8 @@
 - [Create a rewarded ad](Creating-a-rewarded-ad)
 ### App open
 - [Create an app open ad](Creating-an-app-open-ad)
+### Rewarded Interstitial
+- [Create a rewarded interstitial ad](Creating-a-rewarded-interstitial-ad)
 
 ---
 - [TODO](TODO)
