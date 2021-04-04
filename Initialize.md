@@ -68,6 +68,8 @@ You can always change the default ad unit id by using the setter `MobileAds.nati
   - `MobileAds.appOpenAdUnitId = ...`
   - `MobileAds.rewardedInterstitialAdUnitId = ...`
 
+You can also set a custom id in the constructor of every ad, and in the load method of many!
+
 You can find a complete example [here](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/main.dart)
 
 ## Always test with test ads
