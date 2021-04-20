@@ -22,7 +22,7 @@ ad.onEvent.listen((e) {
 ```
 
 Instead of `InterstitialAdEvent`, you can use:
-  - `RewardedAdEvent` for Rewarded Ads
+  - `RewardedAdEvent` for Rewarded Ads and Rewarded Interstitial Ads
   - `AppOpenEvent` for App Open Ads
 
 ### Native and Banner Ads
@@ -52,6 +52,7 @@ ad.onEvent.listen((e) {
 ### [Load error codes](https://support.google.com/admob/thread/3494603?hl=en)
 | Code | Name | Description
 | ---- | --------------- | - |
+| -1   | Timeout reached | The load timeout was achieved |
 | 0    | Internal error  | Something happened internally, usually, an invalid response is received from the server |
 | 1    | Invalid request | The request was invalid, usually, the ad unit ID was incorrect |
 | 2    | Network error   | The request was unsuccessful due to network connectivity |
