@@ -29,9 +29,7 @@ NativeAd(
 )
 ```
 
-This library provides a default layout builder: `adBannerLayoutBuilder`:
-![A native ad screenshot](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/banner_size_ad.png)\
-The code for this can be found on [example](https://github.com/bdlukaa/native_admob_flutter/blob/master/example/lib/screens/native_ads.dart)
+This library provides built-in ad templates. You can [use the templates](#using-templates) or [create your layout builder](#creating-a-layout-builder)
 
 ## Creating a layout builder
 
@@ -88,6 +86,16 @@ Learn more:
 
 - [Native ads policies & guidelines](https://support.google.com/admob/answer/6329638?hl=en&ref_topic=7384666)
 - [AdMob native ads policy compliance checklist](https://support.google.com/admob/answer/6240814?hl=en&ref_topic=7384666)
+
+## Using templates
+
+We provide 3 templates by default:
+
+| Name | Preview | Info |
+| ---- | ------- | ---- |
+| `adBannerLayoutBuilder` | ![Banner Layout Builder Preview](https://github.com/bdlukaa/native_admob_flutter/blob/master/screenshots/native/banner_size_ad.png?raw=true) | Use the banner layout builder to build a native ad that acts like a `BannerAd`, but has the advantage to fit the whole screen and resize itself when the orientation changes |
+| `smallAdTemplateLayoutBuilder` | ![Small Template Preview](https://developers.google.com/admob/images/android_small_template.png) | The small template is ideal for `ListView`s, or any time you need a long rectangular ad view. For instance you could use it for in-feed ads. |
+| `mediumAdTemplateLayoutBuilder` | ![Medium Template Preview](https://developers.google.com/admob/images/android_medium_template.png) | The medium template is meant to be a one-half to three-quarter page view but can also be used in feeds. It is good for landing pages or splash pages. |  
 
 ## Customizing views
 
